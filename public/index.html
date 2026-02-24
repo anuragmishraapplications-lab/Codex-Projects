@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BSE Realtime Stock Analyzer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>BSE Realtime Stock Analyzer</h1>
+      <p>Pattern + technical + fundamental scoring for return-focused investors.</p>
+    </header>
+
+    <main>
+      <section class="controls">
+        <label for="symbols">Yahoo symbols (comma-separated, use .BO)</label>
+        <input id="symbols" value="RELIANCE.BO,TCS.BO,HDFCBANK.BO,INFY.BO,ICICIBANK.BO,SBIN.BO" />
+        <button id="analyzeBtn">Analyze now</button>
+        <p id="status"></p>
+      </section>
+
+      <section>
+        <h2>Recommendations</h2>
+        <div id="cards" class="cards"></div>
+      </section>
+
+      <section>
+        <h2>Scoreboard</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Stock</th><th>Price</th><th>Day %</th><th>Total Score</th><th>Recommendation</th><th>Confidence</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </section>
+
+      <p class="disclaimer">Educational prototype only. Not financial advice.</p>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

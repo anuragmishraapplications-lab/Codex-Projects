@@ -1,0 +1,12 @@
+{
+  "name": "bse-stock-analyzer",
+  "version": "1.0.0",
+  "description": "Realtime BSE stock analyzer and recommendation dashboard",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test"
+  }
+}
